@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- 文档类型：标准 HTML5 -->
+<html lang="zh-CN">
+<!-- 页面语言：简体中文 -->
+<head>
+    <!-- 字符编码 UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- 移动端视口适配 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 浏览器标签标题 -->
+    <title>File Tool · 本地文件工具箱</title>
+    <!-- 全局基础样式 -->
+    <link rel="stylesheet" href="assets/styles/base.css">
+    <!-- 布局样式 -->
+    <link rel="stylesheet" href="assets/styles/layout.css">
+    <!-- 组件样式 -->
+    <link rel="stylesheet" href="assets/styles/components.css">
+    <!-- 图片商用工具专用样式 -->
+    <link rel="stylesheet" href="assets/styles/image-tools.css">
+    <!-- MD5 库：通过 CDN 加载，供 hash.js 使用全局 SparkMD5 -->
+    <script src="https://cdn.jsdelivr.net/npm/spark-md5@3.0.2/spark-md5.min.js"></script>
+</head>
+<body>
+    <!-- 顶栏：产品名与说明 -->
+    <header class="app-header">
+        <h1 class="app-title">File Tool</h1>
+        <p class="app-subtitle">纯浏览器本地处理，文件不上传服务器</p>
+    </header>
+
+    <!-- 主体布局 -->
+    <div class="app-layout">
+        <!-- 侧栏：由 app.js 根据 toolRegistry 动态生成按钮 -->
+        <nav id="app-nav" class="app-nav" aria-label="工具导航"></nav>
+        <!-- 主区：各工具面板由 app.js 注入 -->
+        <main id="app-panels" class="app-main" aria-live="polite"></main>
+    </div>
+
+    <!-- 应用入口：ES Module，需通过本地 HTTP 服务打开 -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

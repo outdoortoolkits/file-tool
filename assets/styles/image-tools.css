@@ -1,0 +1,42 @@
+/* 商用图片工具：裁切舞台、工具栏、EXIF 日志 */
+
+/* 主内容区在图片工具下略加宽 */
+.app-main {
+  max-width: 100%;
+}
+
+/* 裁切预览容器 */
+.crop-stage {
+  max-height: 420px;
+  margin: 12px 0;
+  background: #0f172a;
+  overflow: hidden;
+}
+
+/* Cropper 内图片最大高度 */
+.crop-img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 工具按钮行 */
+.toolbar .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+/* EXIF 输出区域 */
+.exif-log {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  max-height: 360px;
+  overflow: auto;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
